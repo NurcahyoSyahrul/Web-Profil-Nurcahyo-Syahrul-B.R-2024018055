@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profil Mahasiswa</title>
+
+<style>
+
+/* BODY */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* NAVBAR */
+nav{
+background:#1565c0;
+text-align:center;
+padding:12px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+font-size:16px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* HERO HOME */
+.hero{
+height:500px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+
+background:linear-gradient(-45deg,#0d47a1,#1565c0,#42a5f5,#64b5f6);
+background-size:400% 400%;
+
+animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* FOTO PROFIL */
+.profile-img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid white;
+
+box-shadow:
+0 0 10px #fff,
+0 0 20px #42a5f5,
+0 0 40px #42a5f5;
+
+margin-bottom:20px;
+}
+
+/* SECTION */
+.section{
+padding:60px 20px;
+}
+
+/* CARD */
+.card{
+background:white;
+max-width:900px;
+margin:auto;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+margin-top:20px;
+}
+
+/* LIST */
+ul{
+padding-left:20px;
+}
+
+/* SKILL */
+.skill{
+margin:10px 0;
+}
+
+.bar{
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.bar div{
+height:12px;
+background:#1565c0;
+}
+
+/* KONTAK */
+.contact-icons{
+text-align:center;
+margin-bottom:20px;
+}
+
+.contact-icons a{
+display:inline-block;
+margin:8px;
+padding:10px 15px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.ig{background:#e1306c;}
+.fb{background:#1877f2;}
+.gmail{background:#ea4335;}
+.wa{background:#25d366;}
+
+textarea{
+width:100%;
+height:100px;
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#1565c0;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+margin-top:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0d47a1;
+}
+
+/* FOOTER */
+footer{
+background:#0d47a1;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Website Profil Mahasiswa</h1>
+<p>Universitas Sarjanawiyata Tamansiswa Yogyakarta</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#profil">Profil</a>
+<a href="#kontak">Kontak</a>
+</nav>
+
+<!-- HOME HERO -->
+<section class="hero" id="home">
+
+<div>
+
+<img src="profil.jpg" class="profile-img">
+
+<h1>Nurcahyo Syahrul Basuki Rahmat</h1>
+
+<p>
+Saya adalah mahasiswa Program Studi Informatika yang memiliki minat besar dalam bidang teknologi informasi, pemrograman, dan pengembangan website. Saya memiliki ketertarikan dalam mempelajari berbagai bahasa pemrograman serta teknologi web untuk menciptakan solusi digital yang bermanfaat. Saya juga terus berusaha mengembangkan kemampuan saya dalam bidang IT agar dapat menjadi seorang profesional di dunia teknologi di masa depan.
+</p>
+
+</div>
+
+</section>
+
+<!-- PROFIL -->
+<section class="section" id="profil">
+
+<div class="card">
+
+<h2 style="text-align:center;">Profil Lengkap</h2>
+
+<div class="grid">
+
+<div>
+
+<h3>Data Diri</h3>
+
+<p><b>Nama :</b> Nurcahyo Syahrul Basuki Rahmat</p>
+<p><b>NIM :</b> 2024018055</p>
+<p><b>Program Studi :</b> Informatika</p>
+<p><b>Universitas :</b> Universitas Sarjanawiyata Tamansiswa Yogyakarta</p>
+
+<p><b>Alamat :</b><br>
+Jl. Rejo Bintung<br>
+Bintaran Kulon, Srimulyo<br>
+Piyungan, Bantul, Yogyakarta
+</p>
+
+<h3>Pendidikan</h3>
+
+<ul>
+<li>SD Bintaran</li>
+<li>SMPN 1 Piyungan</li>
+<li>SMAN 1 Piyungan</li>
+<li>S1 Informatika – Universitas Sarjanawiyata Tamansiswa Yogyakarta</li>
+</ul>
+
+</div>
+
+<div>
+
+<h3>Hobi</h3>
+
+<ul>
+<li>Belajar Pemrograman</li>
+<li>Menonton Teknologi</li>
+<li>Bermain Game</li>
+<li>Mendengarkan Musik</li>
+</ul>
+
+<h3>Skill</h3>
+
+<div class="skill">HTML
+<div class="bar"><div style="width:50%"></div></div>
+</div>
+
+<div class="skill">CSS
+<div class="bar"><div style="width:50%"></div></div>
+</div>
+
+<div class="skill">MySQL
+<div class="bar"><div style="width:50%"></div></div>
+</div>
+
+<div class="skill">C++
+<div class="bar"><div style="width:50%"></div></div>
+</div>
+
+</div>
+
+</div>
+
+<h3 style="text-align:center;margin-top:30px;">Lokasi Rumah</h3>
+
+<p style="text-align:center;">
+📍 Jl. Rejo Bintung, Bintaran Kulon, Srimulyo, Piyungan, Bantul
+</p>
+
+<iframe
+src="https://www.google.com/maps?q=Bintaran%20Kulon%20Srimulyo%20Piyungan%20Bantul&output=embed"
+width="100%"
+height="320"
+style="border:0;border-radius:10px;">
+</iframe>
+
+<p style="text-align:center;margin-top:10px;">
+<a href="https://maps.app.goo.gl/Y6YtN3zYJXnuQChU6" target="_blank"
+style="background:#1565c0;color:white;padding:8px 15px;border-radius:6px;text-decoration:none;">
+Lihat Lokasi di Google Maps
+</a>
+</p>
+
+</div>
+
+</section>
+
+<!-- KONTAK -->
+<section class="section" id="kontak">
+
+<div class="card">
+
+<h2 style="text-align:center;">Kontak Saya</h2>
+
+<div class="contact-icons">
+
+<a class="ig" href="https://www.instagram.com/nurcahosyahrul/" target="_blank">Instagram</a>
+
+<a class="fb" href="https://www.facebook.com/profile.php?id=61560661755830" target="_blank">Facebook</a>
+
+<a class="gmail" href="mailto:nurcahosyahrul@gmail.com">Gmail</a>
+
+<a class="wa" href="https://wa.me/62895368296161" target="_blank">WhatsApp</a>
+
+</div>
+
+<h3>Kirim Pesan</h3>
+
+<form>
+
+<textarea placeholder="Tulis pesan anda..."></textarea>
+
+<br>
+
+<button type="submit">Kirim</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Profil Mahasiswa | Universitas Sarjanawiyata Tamansiswa</p>
+</footer>
+
+</body>
+</html>
